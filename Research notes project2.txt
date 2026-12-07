@@ -1,2 +1,23 @@
 Research notes
 
+About chatgpt 6.2-Astra
+
+
+Introducing the model
+Astra is intended for tasks requiring advanced reasoning and multiple steps.
+It can work with different types of information, including text, images, and computer-based tools.
+GPT-6.2 Astra is designed for complex professional tasks and difficult projects.
+Can create professional documents, presentations, spreadsheets, and code.
+Supports computer interaction, research, and multi-step tasks.
+Scored 5.2 points higher than GPT-6 Astra on the Agents' Last Exam.
+Uses 22% fewer output tokens on OpenAI's GDPval v2 benchmark.
+It aims to reduce the amount of human effort needed for complicated professional work.
+
+Overall impact of 6.2Astra
+Shows how AI is expanding into scientific and professional field
+AI is developing beyond answering everyday questions.
+It can support professional work, scientific research, and complex problem-solving.
+It helps humans analyze large amounts of information.
+Could change how humans approach scientific discoveries and problem-solving.
+Human expertise and scientific verification are still necessary.
+
