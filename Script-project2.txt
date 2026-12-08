@@ -1,0 +1,13 @@
+Kyaw Bhone Khant
+-----------------------------------------------------------------------------------------------------------------------
+I am gonna start the into with our GP number and our name and brief info of the whole project.
+
+1. Introducing GPT-6.2 Astra and Sol
+
+Today, I will be introducing GPT-6.2 Astra, a new AI model developed by OpenAI.
+
+GPT-6.2 Astra is designed to handle complex tasks that require advanced reasoning and problem-solving. Unlike ordinary AI chatbots, it can help users complete professional work, create presentations, spreadsheets, documents, and even write code.
+
+It can also interact with computer tools and complete tasks that involve multiple steps. Its purpose is to make complicated work easier and more efficient.
+
+-----------------------------------------------------------------------------------------------------------------------
