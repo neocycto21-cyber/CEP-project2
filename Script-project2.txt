@@ -11,3 +11,23 @@ GPT-6.2 Astra is designed to handle complex tasks that require advanced reasonin
 It can also interact with computer tools and complete tasks that involve multiple steps. Its purpose is to make complicated work easier and more efficient.
 
 -----------------------------------------------------------------------------------------------------------------------
+Satt Linn Tun
+-----------------------------------------------------------------------------------------------------------------------
+### 2. Protein Design Capabilities
+
+One interesting development is Astra's role in protein design.
+Proteins are important molecules in living organisms because they perform many biological functions.
+OpenAI demonstrated that its GPT-6 models can help design new protein structures and amino acid sequences.
+In collaboration with a research partner called Onava, researchers tested 322 AI-designed proteins. Out of these, 35 showed positive binding results.
+This is important because AI could help scientists explore new protein designs and potentially contribute to future medical research and biotechnology.
+However, these designs still need to be tested in laboratories.
+
+
+### 3. Searching for Distant Planets
+Another interesting application is space exploration.
+Astronomers use a method called the transit method to search for planets outside our solar system. It works by observing small changes in the brightness of stars when a planet passes in front of them.
+Astra helped analyze astronomical data involving approximately 19 million stars and identified 49 potential planet candidates in an initial search.
+This demonstrates how AI can help researchers analyze huge amounts of information much faster and identify patterns that might otherwise be overlooked.
+However, further observations are needed to confirm whether these candidates are actually planets.
+-----------------------------------------------------------------------------------------------------------------------
+
