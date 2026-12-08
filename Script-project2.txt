@@ -30,4 +30,16 @@ Astra helped analyze astronomical data involving approximately 19 million stars 
 This demonstrates how AI can help researchers analyze huge amounts of information much faster and identify patterns that might otherwise be overlooked.
 However, further observations are needed to confirm whether these candidates are actually planets.
 -----------------------------------------------------------------------------------------------------------------------
+### 4. Overall Impact of GPT-6.2 Astra
+
+Overall, GPT-6.2 Astra shows that artificial intelligence is becoming more than just a tool for answering questions.
+It can support professional work, scientific research, and complex problem-solving.
+It may help researchers save time, explore new ideas, and make advanced research more accessible.
+However, AI can still make mistakes, so human knowledge and verification remain important.
+
+### Conclusion
+
+In conclusion, GPT-6.2 Astra represents an important development in artificial intelligence. From designing proteins to helping search for distant planets, it demonstrates how AI could contribute to different fields and shape the future of scientific research.
+
+Thank you for listening.
 
