@@ -12,7 +12,34 @@ Supports computer interaction, research, and multi-step tasks.
 Scored 5.2 points higher than GPT-6 Astra on the Agents' Last Exam.
 Uses 22% fewer output tokens on OpenAI's GDPval v2 benchmark.
 It aims to reduce the amount of human effort needed for complicated professional work.
+*Design Capabilities*
 
+GPT-6 models demonstrated the ability to design new protein structures and amino acid sequences.
+
+
+
+OpenAI collaborated with a research partner called Onava to test AI-designed proteins.
+
+
+
+Researchers tested 322 AI-designed minibinders.
+
+
+
+35 out of 322 designs showed positive binding results.
+
+
+
+This research could support future developments in biotechnology and medicine.
+Proteins are important molecules responsible for many biological functions in the human body.
+
+
+
+Designing proteins normally requires specialized scientific knowledge and laboratory experiments.
+
+
+
+AI can help researchers explore different protein designs more efficiently.
 Interesting Fact About Finding Planets
 Astra was used to analyze astronomical data from space telescopes.
 It helped analyze data involving approximately 19 million stars.
