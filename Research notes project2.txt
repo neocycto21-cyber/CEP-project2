@@ -13,6 +13,16 @@ Scored 5.2 points higher than GPT-6 Astra on the Agents' Last Exam.
 Uses 22% fewer output tokens on OpenAI's GDPval v2 benchmark.
 It aims to reduce the amount of human effort needed for complicated professional work.
 
+Interesting Fact About Finding Planets
+Astra was used to analyze astronomical data from space telescopes.
+It helped analyze data involving approximately 19 million stars.
+The method used to identify potential planets is called the transit method.
+Scientists observe changes in the brightness of stars to identify possible planets.
+Astra helps automate the analysis of large amounts of telescope data.
+AI helped researchers identify patterns in star brightness that could indicate planets.
+It identified 49 potential planet candidates in an initial search.
+Further scientific observations are required to confirm potential planets.
+
 Overall impact of 6.2Astra
 Shows how AI is expanding into scientific and professional field
 AI is developing beyond answering everyday questions.
