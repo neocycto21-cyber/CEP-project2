@@ -30,6 +30,8 @@ Astra helped analyze astronomical data involving approximately 19 million stars 
 This demonstrates how AI can help researchers analyze huge amounts of information much faster and identify patterns that might otherwise be overlooked.
 However, further observations are needed to confirm whether these candidates are actually planets.
 -----------------------------------------------------------------------------------------------------------------------
+Sparsh
+-----------------------------------------------------------------------------------------------------------------------
 ### 4. Overall Impact of GPT-6.2 Astra
 
 Overall, GPT-6.2 Astra shows that artificial intelligence is becoming more than just a tool for answering questions.
