@@ -8,5 +8,5 @@ We made our presentation about new model Chatgpt Astra-6.2
 Our memeber - Satt Linn Tun, Sparshdeep Kaur & Kyaw Bhone Khant
 
 Here is our video for presentation :
-https://1drv.ms/v/c/563b185a473eb389/IQD3ZTZCRyuFSpWBX8OPq3UVAUbfAZx2-Y8X23VoqPBF8XQ
-
+https://1drv.ms/v/c/563b185a473eb389/IQD3ZTZCRyuFSpWBX8OPq3UVAUbfAZx2-Y8X23VoqPBF8XQ (one drive)
+https://youtu.be/dmkOimNeWU8 (youtube)
