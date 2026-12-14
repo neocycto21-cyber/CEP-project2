@@ -1,0 +1,65 @@
+Reflection — Kyaw Bhone Khant
+
+Part A — AI Grading Reflection
+
+A1. AI Model 1 — Summary
+
+The first AI I used was ChatGPT, and it gave our project 32/100.
+
+- Content & Presentation: 12/25
+- GitHub Collaboration: 13/25
+- AI Evaluation Setup: 5/25
+- Reflection Quality: 2/25
+
+ChatGPT said our examples about protein design and astronomy were good because they showed how AI is used in real life. However, it also pointed out that our video was longer than required, we forgot to add a discussion question, and our GitHub files needed more work.
+
+A2. AI Model 2 — Summary
+
+The second AI was Claude, and it gave us 30/100.
+
+- Content & Presentation: 16/25
+- GitHub Collaboration: 10/25
+- AI Evaluation Setup: 4/25
+- Reflection Quality: 0/25
+
+Claude liked how we organized the presentation and used scientific examples to explain the topic. It also mentioned that all three members took part. However, it noticed the same problems with the video length and missing discussion question. It also suggested that we improve our GitHub activities and upload the required documents.
+
+Both AI models gave us low marks for the AI Evaluation and Reflection sections because those parts were not uploaded when they evaluated our project.
+
+A3. Comparison — What Was Similar? What Was Different?
+
+Both models had similar opinions about our project. They liked our examples but agreed that the presentation was too long and needed a discussion question.
+
+Their scores were a little different. Claude gave us 16/25 for Content & Presentation, while ChatGPT only gave us 12/25. On the other hand, ChatGPT gave us a slightly higher score for GitHub Collaboration. I think both feedbacks were useful because they helped us notice different things that needed improvement.
+
+A4. Do You Agree With the AI's Grade?
+
+I think their grades were mostly reasonable because we did miss some requirements. We should have paid more attention to the presentation time and remembered to include a question for the audience.
+
+What surprised me was that the two models gave different scores for the same presentation. Also, neither AI could properly check our actual video because they could not access the OneDrive or YouTube video directly. This means they could not fully judge our slide design, pronunciation, or speaking skills.
+
+A5. What Would You Do Differently?
+
+If I could do the project again, I would manage our time better and check the requirements more carefully before submitting everything. I would also try to communicate more through GitHub so our teamwork would be easier to see.
+
+I would still keep our scientific examples because they helped make the presentation more interesting. Instead of removing them, I would try to explain them in a shorter way.
+
+Part B — AI Research Reflection
+
+B1. How You Used AI During Research
+
+For our research, we mainly checked the official ChatGPT website. We did not really depend on AI to find all the information. We mostly used it to develop ideas and decide which examples would be interesting to include in our presentation.
+
+B2. What Worked Well
+
+The most helpful thing was checking our script. After writing it, we gave it to AI to check grammar and make some sentences sound smoother. This helped make our script easier to present.
+
+B3. What Did Not Work Well
+
+I did not really have any major problems when using AI. However, not every suggestion was useful, so we still had to choose which ones we wanted to use.
+
+B4. Overall Reflection
+
+Using AI made some parts of the project easier and saved us time. I would definitely continue using it for future assignments because it can be helpful when improving ideas and checking work.
+
+I think AI is a really useful tool for education as long as students use it properly. For example, it can help explain difficult topics and make exam revision easier. However, I would rather use it to improve my own work instead of letting it do everything for me.
